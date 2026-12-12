@@ -1,15 +1,18 @@
-# Simple To-Do List in Python
+# To-Do List
 
-This is a simple command-line To-Do List application written in Python.
+A small Python command-line application for managing personal tasks.
 
 ## Features
-- Add tasks
-- View tasks
-- Remove tasks
-- Save tasks to a file
+- Add, display and remove tasks.
+- Save tasks locally in a text file.
+- Handle invalid menu choices and task numbers.
 
-## Usage
-Run the script:
-```
+## Run locally
+
+Requires Python 3.
+
+```bash
 python todo.py
 ```
+
+Tasks are stored in `tasks.txt` in the current working directory. No third-party packages are required.
